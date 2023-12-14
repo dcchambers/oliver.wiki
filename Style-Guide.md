@@ -15,4 +15,5 @@ Colors are inspired by the [Solarized color scheme](https://ethanschoonover.com/
 
 - Background: `#FDF6E3`
 - Accent Color 1: `#EEE8D5`
-- Text Color: #
+- Primary Text Color: `#`
+- Secondary Text Color: `#`
