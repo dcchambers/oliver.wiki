@@ -36,6 +36,8 @@ _oliver_ is a jekyll theme designed for personal websites and blogs.
   - page
   - post
   - list (A special page type for lists of things, reviews, etc)
+- First class support for code blocks.
+  - See: https://github.com/rouge-ruby/rouge, https://kramdown.gettalong.org/syntax_highlighter/rouge.html
 
 ## Resources
 
