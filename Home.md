@@ -6,4 +6,9 @@
 
 This is the home for development and planning of the _oliver_ jekyll theme.
 
-Looking for usage docs? See [documentation](#).
+Looking for general usage docs? See [documentation](#).
+
+---
+
+- [[Planning Document]]
+- [[Style Guide]]
