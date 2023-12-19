@@ -5,6 +5,7 @@ _oliver_ is a jekyll theme designed for personal websites and blogs.
 ## Mock-ups
 
 <img src="https://github.com/dcchambers/oliver/assets/3454131/e26949d0-2665-4621-998d-680a3047cfbe" width="400"/>
+<img src="https://github.com/dcchambers/oliver/assets/3454131/3da4f2a0-971f-4736-b102-14eeb5adf19a" width="400"/>
 
 ## Design Ideas
 
