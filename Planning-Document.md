@@ -27,6 +27,10 @@ _oliver_ is a jekyll theme designed for personal websites and blogs.
 - Jekyll Theme
   - Should be installable as gem-based theme
   - Should be 100% compatible with github pages
+- CSS Styling
+  - Vanilla CSS?
+  - Tailwind? https://tailwindcss.com/
+    - DaisyUI? https://daisyui.com/
 
 ## Misc Requirements
 
