@@ -38,8 +38,8 @@ _oliver_ is a jekyll theme designed for personal websites and blogs.
 - Add ability to put a small bio/text blob above the list of blog posts on the main page
 - Page types
   - page
-  - post
-  - list (A special page type for lists of things, reviews, etc)
+  - post (blog)
+  - list/collection (A special page type for lists of things, reviews, etc)
 - First class support for code blocks.
   - See: https://github.com/rouge-ruby/rouge, https://kramdown.gettalong.org/syntax_highlighter/rouge.html
 - Archive page for a list of *all* blog posts
